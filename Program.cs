@@ -29,3 +29,13 @@ Console.WriteLine($"string: {foodName}");
 Console.WriteLine($"double: {foodRating}");
 Console.WriteLine($"char: {foodCategory}");
 Console.WriteLine($"DateTime: {orderDate}");
+// Exercise 4: Receipt Formatting
+
+decimal subtotal = 1480.5m;
+decimal deliveryFee = 60m;
+decimal total = subtotal + deliveryFee;
+
+Console.WriteLine("----- RECEIPT -----");
+Console.WriteLine($"Subtotal:     {subtotal,10:N2}");
+Console.WriteLine($"Delivery Fee: {deliveryFee,10:N2}");
+Console.WriteLine($"Total:        {total,10:N2}");
