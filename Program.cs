@@ -48,3 +48,22 @@ decimal secondResult = (decimal)7 / 2;
 Console.WriteLine($"Decimal division: {secondResult}");
 
 // I would use decimal because delivery fee splitting needs accurate fractional amounts.
+// Exercise 6: Value Types vs Reference Types
+
+// Value types: assigning an int creates an independent copy.
+int originalNumber = 10;
+int copiedNumber = originalNumber;
+
+copiedNumber = 20;
+
+Console.WriteLine($"Original number: {originalNumber}");
+Console.WriteLine($"Copied number: {copiedNumber}");
+
+// Reference types: assigning a List copies the reference, not the list.
+List<string> originalFoods = new List<string> { "Pizza", "Burger" };
+List<string> copiedFoods = originalFoods;
+
+copiedFoods.Add("Doro Wot");
+
+Console.WriteLine($"Original foods: {string.Join(", ", originalFoods)}");
+Console.WriteLine($"Copied foods: {string.Join(", ", copiedFoods)}");
