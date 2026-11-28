@@ -88,3 +88,21 @@ Console.WriteLine($"Length (??): {safeNote.Length}");
 // 3. Null-conditional operator (?.)
 int? noteLength = customerNote?.Length;
 Console.WriteLine($"Length (?.): {noteLength}");
+// Exercise 8: Safe Parsing with TryParse
+
+Console.Write("Enter ETB amount: ");
+
+string? input = Console.ReadLine();
+
+if (!decimal.TryParse(input, out decimal amount))
+{
+    Console.WriteLine("Invalid amount. Please enter a number.");
+}
+else if (amount <= 0)
+{
+    Console.WriteLine("Amount must be greater than zero.");
+}
+else
+{
+    Console.WriteLine($"Amount: {amount:N2} ETB");
+}
