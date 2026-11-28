@@ -67,3 +67,24 @@ copiedFoods.Add("Doro Wot");
 
 Console.WriteLine($"Original foods: {string.Join(", ", originalFoods)}");
 Console.WriteLine($"Copied foods: {string.Join(", ", copiedFoods)}");
+// Exercise 7: Null Safety
+
+string? customerNote = null;
+
+// 1. Explicit null check
+if (customerNote != null)
+{
+    Console.WriteLine($"Length (if): {customerNote.Length}");
+}
+else
+{
+    Console.WriteLine("Length (if): 0");
+}
+
+// 2. Null-coalescing operator (??)
+string safeNote = customerNote ?? "";
+Console.WriteLine($"Length (??): {safeNote.Length}");
+
+// 3. Null-conditional operator (?.)
+int? noteLength = customerNote?.Length;
+Console.WriteLine($"Length (?.): {noteLength}");
