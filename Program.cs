@@ -39,3 +39,12 @@ Console.WriteLine("----- RECEIPT -----");
 Console.WriteLine($"Subtotal:     {subtotal,10:N2}");
 Console.WriteLine($"Delivery Fee: {deliveryFee,10:N2}");
 Console.WriteLine($"Total:        {total,10:N2}");
+// Exercise 5: Integer Division
+
+int firstResult = 7 / 2;
+Console.WriteLine($"Integer division: {firstResult}");
+
+decimal secondResult = (decimal)7 / 2;
+Console.WriteLine($"Decimal division: {secondResult}");
+
+// I would use decimal because delivery fee splitting needs accurate fractional amounts.
